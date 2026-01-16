@@ -1,64 +1,47 @@
+<body class="weather-icons" aria-hidden="true">
 
-    <body xmlns="http://www.w3.org/2000/svg" class="text-center">
-  <div style= "margin:50px 15%;">
-    <h2>Animated Weather Icons</h2>
-  <div class="icon" >
-    <div class="cloud2 small-cloud"></div>
-    <div class="cloud2"></div>
-  </div>
-  
- <div class="icon">
-  <div class="cloud2"></div>
-  <div class="rain"></div>
-</div>
-  
-  <div class="icon" >
-    <div class= "cloud2"></div>
-    <div class="thunder">
-      <div class="bolt"></div>
+  <section id="icon-set" aria-hidden="true" style="display:flex;gap:18px;align-items:center;">
+    <div class="icon" data-weather="clouds" title="Cloudy" aria-hidden="true">
+      <div class="cloud2 small-cloud"></div>
+      <div class="cloud2"></div>
+    </div>
+
+    <div class="icon" data-weather="rain" title="Rain" aria-hidden="true">
+      <div class="cloud2"></div>
+      <div class="rain"></div>
+    </div>
+
+    <div class="icon" data-weather="thunder" title="Thunderstorm" aria-hidden="true">
+      <div class="cloud2"></div>
+      <div class="thunder">
         <div class="bolt"></div>
+        <div class="bolt"></div>
+      </div>
     </div>
-  </div>
-  
-  <div class="icon">
-    <div class="rays">
-    <div class="ray"></div>
-    <div class="ray"></div>
-    <div class="ray"></div>
-    <div class="ray"></div>
-    </div>
-    <div class="sun"></div>
-  </div>
 
-      <div class="icon">
-          <div class="cloud2"></div>
-          <div class="drizzle"></div>
+    <div class="icon" data-weather="clear" title="Clear / Sunny" aria-hidden="true">
+      <div class="rays" aria-hidden="true">
+        <div class="ray"></div><div class="ray"></div><div class="ray"></div><div class="ray"></div>
       </div>
+      <div class="sun"></div>
+    </div>
 
-      <div class="icon">
-          <div class="cloud2"></div>
-          <div class="snow">
-          <div class="flake"></div>
-          <div class="flake"></div>
-          <div class="flake"></div>
-          <div class="flake"></div>
-            </div>
-      </div>
-    
-    <div class="icon">
-      <div class="extreme text-center">
-        <div class="harsh-wind"></div>
-        <div class="harsh-wind"></div>
-        <div class="harsh-wind"></div>
-        <div class="harsh-wind"></div>
-        <div class="harsh-wind"></div>
-        <div class="harsh-wind"></div>
-        <div class="harsh-wind"></div>
+    <div class="icon" data-weather="drizzle" title="Drizzle" aria-hidden="true">
+      <div class="cloud2"></div>
+      <div class="drizzle"></div>
+    </div>
+
+    <div class="icon" data-weather="snow" title="Snow" aria-hidden="true">
+      <div class="cloud2"></div>
+      <div class="snow">
+        <div class="flake"></div><div class="flake"></div><div class="flake"></div><div class="flake"></div>
       </div>
     </div>
-      
-  </div>
-      
-<p>by <a href="https://codepen.io/ysajid" style="color:white;">ysajid</a></p>
-<p>Inspired by <u><a target="_blank"href="https://codepen.io/joshbader/pen/EjXgqr"  style="color:rgba(255,255,255,.5);">this pen</a></u> by joshbader</p>
+
+    <div class="icon" data-weather="wind" title="Windy" aria-hidden="true">
+      <div class="extreme">
+        <div class="harsh-wind"></div><div class="harsh-wind"></div><div class="harsh-wind"></div>
+      </div>
+    </div>
+  </section>
 </body>
